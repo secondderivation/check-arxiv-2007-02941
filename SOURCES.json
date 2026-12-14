@@ -1,0 +1,81 @@
+{
+  "paper": "2007.02941v3",
+  "doi": "10.1051/0004-6361/202038861",
+  "checked": "2026-12-08T08:44:53+00:00",
+  "paper_files": [
+    {
+      "name": "2007.02941v3.pdf",
+      "url": "https://arxiv.org/pdf/2007.02941v3",
+      "sha256": "ae00fb351ad9f0084178352cc3ed221170ee0b7aa785205c173019ff4b3a15f9"
+    },
+    {
+      "name": "2007.02941v3-src.tar.gz",
+      "url": "https://arxiv.org/src/2007.02941v3",
+      "sha256": "71465d5fbcb4e2937b4f8844d9d863275ea6e58913649199c76fbd51311f7be6"
+    }
+  ],
+  "data_and_software": [
+    {
+      "name": "hierarc-1.0.0.tar.gz",
+      "url": "https://files.pythonhosted.org/packages/05/8d/dea2e71c02ea7783c98896ba6168f1d8326646d6db19844be7fa39b63602/hierarc-1.0.0.tar.gz",
+      "sha256": "6659c461eebe547c2fd206285145b93ccd3acb039b80ea857fd7c23ea632730c"
+    },
+    {
+      "name": "hierarchy_analysis_2020-6c293af582c3.tar.gz",
+      "url": "https://codeload.github.com/TDCOSMO/hierarchy_analysis_2020_public/tar.gz/6c293af582c398a5c9de60a51cb0c44432a3c598",
+      "sha256": "a127c3a3f05bfb2a0c8077c40490f4bd2719732dbf7c41dc4ff09834ffe7406f"
+    },
+    {
+      "name": "lenstronomy-1.5.1.tar.gz",
+      "url": "https://files.pythonhosted.org/packages/88/ca/6220ef9ed20f419c8fb66c9aef48b89bdcb63578981cbc8bf0b14e3a35fd/lenstronomy-1.5.1.tar.gz",
+      "sha256": "553d89bb78dfd5dfb55d61494d47c5796ac81095e0433b2a5147f5e5b0f56470"
+    }
+  ],
+  "plans": [
+    {
+      "file": "PROTOCOL.md",
+      "revision": "2fe26a0e5b878eafab7587f7f95612c6d0b6d2ba",
+      "sha256": "1ceed74799f5b0d4be550d0d74d3a339b0bcc6326749fcb1c422c5c2225ef399",
+      "date": "2026-12-08T13:10:16+00:00"
+    },
+    {
+      "file": "PROTOCOL-AMENDMENT-1.md",
+      "revision": "bf833a94212bc90f65b997f62fc180f31bb97ea0",
+      "sha256": "65fa92bf00dd57c89486a65e62ad2456bd51e9bd79d442d407070f929112d336",
+      "date": "2026-12-09T09:04:43+00:00"
+    },
+    {
+      "file": "PROTOCOL-AMENDMENT-1a.md",
+      "revision": "4fcbb69bb41337439ad88065f2df1cfb27545171",
+      "sha256": "ad6963cb865c8f5d0dc442a56fc633e4f4c9ca741921c27ca4f622221e1c1bb9",
+      "date": "2026-12-09T22:36:37+01:00"
+    },
+    {
+      "file": "PROTOCOL-AMENDMENT-2.md",
+      "revision": "397974bd5e1076f0aac3386f9008743400b02a50",
+      "sha256": "505f9a53a4664260d36ac70fad92870cf64a3c7f1ceeecefc14851cfcd8ab50d",
+      "date": "2026-12-12T17:40:30+00:00"
+    }
+  ],
+  "original_routines": {
+    "file": "table6.py",
+    "revision": "397974bd5e1076f0aac3386f9008743400b02a50",
+    "sha256": "9c1c627bf8f6243d933b3af8d0f7f3282d7a5f9c21acdc39c4eb10a90b592c3d",
+    "date": "2026-12-12T17:40:30+00:00"
+  },
+  "summary_sources": [
+    {
+      "file": "quantiles.json",
+      "revision": "41b55b9b18dc45b202b7d4e130d9bc427655fb1e",
+      "sha256": "6c48b3ecc80a4d27738349ea5f823e2be0e5a0baaaab922b5060d0bf9825483f",
+      "date": "2026-12-13T09:45:26+01:00"
+    },
+    {
+      "file": "table6.json",
+      "revision": "2982ddf7f9c870f045ebbfca29ed948659cf9cf8",
+      "sha256": "9d1ed17fd92107713b410b54917c5253b6e17451d857e76eefcc5f54f156e239",
+      "date": "2026-12-12T23:05:23+01:00"
+    }
+  ],
+  "values_sha256": "08c4da6a62b4b34bd744ee09aa193e2245bfadb4b8c437d05bb8a91b452ad02c"
+}

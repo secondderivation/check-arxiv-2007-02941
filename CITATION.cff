@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite the reviewed paper as well as this check."
+title: "Second Derivation review of 2007.02941v3"
+version: 0.1.0-rc3
+authors:
+  - name: Second Derivation
+url: https://github.com/secondderivation/check-arxiv-2007-02941
+references:
+  - type: article
+    title: "TDCOSMO IV: Hierarchical time-delay cosmography -- joint inference of the Hubble constant and galaxy density profiles"
+    authors:
+      - name: "S. Birrer et al."
+    doi: 10.1051/0004-6361/202038861
+    url: https://arxiv.org/abs/2007.02941v3
